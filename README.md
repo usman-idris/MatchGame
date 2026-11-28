@@ -1,13 +1,16 @@
 # MatchGame
 
-A small Windows desktop memory game built with WPF. The player reveals emoji tiles, finds eight matching pairs, and tries to complete the board as the timer runs.
+A small Windows desktop emoji-matching exercise built with WPF. The board contains eight pairs and a timer.
 
-## Features
+## How the current game works
 
-- A shuffled board with eight emoji pairs.
-- A timer displayed in tenths of a second.
-- Matched tiles remain hidden; unmatched selections are revealed again.
-- Click the timer after finding all pairs to start another round.
+- Starting a round places all 16 emojis face-up on the board and starts the timer.
+- Clicking a tile hides it. The next selected tile is compared with the first.
+- If the emojis match, the second tile is hidden and the match count advances.
+- If they do not match, the first tile is shown again; the second remains visible.
+- After eight matches, the timer stops. Click the timer text to start another round.
+
+This behavior is based on the current source code and differs from a conventional face-down memory game.
 
 ## Technology
 
@@ -38,7 +41,7 @@ MatchGame/
 
 ## Current status
 
-This is a small learning project. Its game logic and interface are implemented in the WPF window; the repository does not include a published installer or release.
+This is a small learning project. The repository does not include a published installer or release.
 
 ## License
 
